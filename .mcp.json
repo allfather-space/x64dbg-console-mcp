@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "x64dbg": {
+      "command": "python",
+      "args": ["mcp/x64dbg_mcp.py"]
+    }
+  }
+}
