@@ -4,11 +4,6 @@
 
 This project adds a **command-line version of [x64dbg](https://github.com/x64dbg/x64dbg)** and an **[MCP](https://modelcontextprotocol.io) server**, so Claude, Cursor, or any MCP-compatible AI can launch programs, set breakpoints, step through code, read registers and memory, and patch instructions without clicking through a GUI.
 
-```text
-You:    Debug C:\tools\crackme.exe, break on CreateFileW and tell me which file it opens.
-Claude: launch → breakpoint_set kernel32.CreateFileW → run → registers → read_memory [rcx]
-        It opens "C:\Users\...\license.key" with GENERIC_READ.
-```
 
 * 🖥️ **`x64dbg-console.exe`**: x64dbg in your terminal, with an interactive prompt and readable tables
 * 🤖 **JSON mode**: one command per line in, one JSON reply per line out. Built for scripts and AIs.
